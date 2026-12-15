@@ -42,6 +42,9 @@
 <meta name="twitter:title" content="Controla+ — Controle de Gastos Pessoais Offline (PWA)">
 <meta name="twitter:description" content="Gerencie gastos diários, mensais e anuais com comprovantes, meta mensal, tema claro/escuro e relatórios em CSV.">
 <meta name="twitter:image" content="./og-image.png">
+<link rel="canonical" href="https://controla-mais.netlify.app/">
+<meta property="og:url" content="https://controla-mais.netlify.app/">
+
 
 <!-- Dados Estruturados (Schema.org JSON-LD) -->
 <script type="application/ld+json">
@@ -88,6 +91,21 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 [v-cloak]{display:none}
+/* Ocultar selo injetado pelo Netlify fora do #app */
+body > *:not(#app):not(script):not(noscript),
+html > *:not(head):not(body),
+a[href*="netlify.com"][style*="fixed"],
+div[style*="z-index: 2147483647"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  clip-path: inset(100%) !important;
+  transform: scale(0) !important;
+  pointer-events: none !important;
+}
 body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);transition:background .35s,color .35s}
 .app{display:flex;min-height:100vh}
 
